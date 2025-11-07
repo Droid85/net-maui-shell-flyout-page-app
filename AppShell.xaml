@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="lab8.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:lab8"
+    FlyoutBehavior="Flyout">
+
+    <!-- Заголовок меню -->
+    <Shell.FlyoutHeader>
+        <Grid Padding="10" BackgroundColor="#1976D2">
+            <Image Source="dotnet_bot.png" HeightRequest="60" WidthRequest="60" />
+            <Label Text=".NET MAUI Demo"
+                   VerticalOptions="Center"
+                   TextColor="White"
+                   FontSize="20"
+                   Margin="10,0,0,0" />
+        </Grid>
+    </Shell.FlyoutHeader>
+
+    <!-- Нижній колонтитул меню -->
+    <Shell.FlyoutFooter>
+        <StackLayout Padding="10" BackgroundColor="#E3F2FD">
+            <Label Text="© 2025 Andrii Ostapenko"
+                   FontSize="12"
+                   TextColor="Gray"
+                   HorizontalOptions="Center" />
+        </StackLayout>
+    </Shell.FlyoutFooter>
+
+    <!-- Пункти меню -->
+    <FlyoutItem Title="Home" Icon="home.png">
+        <ShellContent ContentTemplate="{DataTemplate local:HomePage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Page A" Icon="pagea.png">
+        <ShellContent ContentTemplate="{DataTemplate local:PageA}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Page B" Icon="pageb.png">
+        <ShellContent ContentTemplate="{DataTemplate local:PageB}" />
+    </FlyoutItem>
+
+    <!-- Службові пункти -->
+    <MenuItem Text="Про застосунок"
+              IconImageSource="info.png"
+              Clicked="OnAboutClicked" />
+
+    <MenuItem Text="Вихід"
+              IconImageSource="exit.png"
+              Clicked="OnExitClicked" />
+
+</Shell>
+

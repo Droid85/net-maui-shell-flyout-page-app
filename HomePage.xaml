@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="lab8.HomePage"
+             Title="HomePage">
+    <FlexLayout Direction="Column" JustifyContent="SpaceBetween" Padding="10">
+
+        <!-- Header -->
+        <Frame BackgroundColor="#1976D2" Padding="10">
+            <Label Text="Головна сторінка"
+                   FontSize="20"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+        </Frame>
+
+        <!-- Основний контент -->
+        <ScrollView>
+            <FlexLayout Direction="Column" AlignItems="Center" Padding="10">
+                <Label Text="Ласкаво просимо до головної сторінки!"
+                       FontSize="18"
+                       HorizontalOptions="Center" />
+                <Image Source="dotnet_bot.png" WidthRequest="120" Margin="10" />
+                <Label Text="Використовується .NET MAUI Shell для створення Flyout меню."
+                       FontSize="16"
+                       HorizontalOptions="Center"
+                       TextColor="Gray" />
+            </FlexLayout>
+        </ScrollView>
+
+        <!-- Footer -->
+        <Frame BackgroundColor="#E3F2FD" Padding="5">
+            <Label Text="Це нижня панель з короткою довідкою."
+                   FontSize="14"
+                   HorizontalOptions="Center" />
+        </Frame>
+    </FlexLayout>
+</ContentPage>
