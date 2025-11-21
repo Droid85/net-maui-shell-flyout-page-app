@@ -1,24 +1,23 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="lab8.PageB"
-             Title="PageB">
+             x:Class="lab8.PageB">
     <FlexLayout Direction="Column" JustifyContent="SpaceBetween" Padding="10">
 
         <Frame BackgroundColor="#F57C00" Padding="10">
-            <Label Text="Сторінка B"
+            <Label Text="Header page B"
                    FontSize="20"
                    TextColor="White"
                    HorizontalOptions="Center" />
         </Frame>
 
         <FlexLayout Direction="Column" AlignItems="Center" Padding="10">
-            <Label Text="Це сторінка B. Вона теж використовує FlexLayout."
+            <Label Text="Page B with FlexLayout."
                    FontSize="16" />
         </FlexLayout>
 
         <Frame BackgroundColor="#FFE0B2" Padding="5">
-            <Label Text="Нижня панель сторінки B."
+            <Label Text="Footer page B"
                    FontSize="14"
                    HorizontalOptions="Center" />
         </Frame>

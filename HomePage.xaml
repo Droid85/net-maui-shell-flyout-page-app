@@ -2,36 +2,65 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="lab8.HomePage"
-             Title="HomePage">
-    <FlexLayout Direction="Column" JustifyContent="SpaceBetween" Padding="10">
+             BackgroundColor="#F9F9F9">
 
-        <!-- Header -->
-        <Frame BackgroundColor="#1976D2" Padding="10">
-            <Label Text="Головна сторінка"
+    <Grid RowDefinitions="Auto,*,Auto"
+          Padding="10">
+
+        <Border 
+            Grid.Row="0"
+            BackgroundColor="#1976D2"
+            StrokeThickness="0"
+            Padding="10">
+            <Label Text="Header main page"
                    FontSize="20"
                    TextColor="White"
-                   HorizontalOptions="Center" />
-        </Frame>
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center" />
+        </Border>
 
-        <!-- Основний контент -->
-        <ScrollView>
-            <FlexLayout Direction="Column" AlignItems="Center" Padding="10">
-                <Label Text="Ласкаво просимо до головної сторінки!"
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="10" Spacing="10">
+
+                <Border BackgroundColor="#FFFFFF"
+                        StrokeThickness="0"
+                        Padding="10">
+                    <Label Text="Commercial banner"
+                           FontSize="14"
+                           TextColor="Black"
+                           HorizontalOptions="Center" />
+                </Border>
+
+                <Label Text="Welcome to main page!"
                        FontSize="18"
+                       HorizontalOptions="Center"
+                       Margin="0,8,0,0" />
+
+                <Image Source="dotnet_bot.png"
+                       WidthRequest="120"
+                       HeightRequest="120"
+                       Margin="10"
                        HorizontalOptions="Center" />
-                <Image Source="dotnet_bot.png" WidthRequest="120" Margin="10" />
-                <Label Text="Використовується .NET MAUI Shell для створення Flyout меню."
+
+                <Label Text="Used .NET MAUI Shell for Flyout menu."
                        FontSize="16"
                        HorizontalOptions="Center"
-                       TextColor="Gray" />
-            </FlexLayout>
+                       TextColor="Gray"
+                       Margin="0,8,0,0" />
+
+            </VerticalStackLayout>
         </ScrollView>
 
-        <!-- Footer -->
-        <Frame BackgroundColor="#E3F2FD" Padding="5">
-            <Label Text="Це нижня панель з короткою довідкою."
+        <Border 
+            Grid.Row="2"
+            BackgroundColor="#FFF"
+            StrokeThickness="0"
+            Padding="10">
+            <Label Text="Footer main page"
                    FontSize="14"
-                   HorizontalOptions="Center" />
-        </Frame>
-    </FlexLayout>
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center" />
+        </Border>
+
+    </Grid>
 </ContentPage>
